@@ -25,3 +25,32 @@ Save and quit
 	save and quit -> :wq
 	save and quit(no colon) -> ZZ
 	quit without saving -> :q!
+
+Move by words, not letters
+	jump to start of next word -> w
+	jump to end of current word -> e
+	jump back to start of word -> b
+
+Operator + motion
+	delete -> d
+	yank (copy) -> y
+	change -> c
+
+	delete word -> dw
+	change a word (delete + insert) -> cw
+	delete to end of word -> de
+	delete backward a word -> db
+
+Copy and Paste (yank and put)
+	yank a word -> yw
+	yank a line -> yy
+	paste after cursor -> p
+	paste before cursor -> P
+
+Work with whole lines
+	delete line -> dd
+	copy line -> yy
+	change entire line -> cc
+	indent line -> >>
+	unindent line -> <<
+

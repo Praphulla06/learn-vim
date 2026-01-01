@@ -1,3 +1,6 @@
 Hello, My name is ..
 Learning Vim..
-Learning Rust programming language..
+Learning Rust Programming ..
+Vim is fast and efficient..
+	Learn vim indentation..
+Learn vim unindentation??..
