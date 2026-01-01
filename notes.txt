@@ -1,0 +1,27 @@
+Start Vim: Type 'vim' in terminal
+Exit Vim -> :q! or :q or :quit.
+
+Move around:
+	h -> left
+	j -> down
+	k -> up
+	l -> right
+
+Basic Editing:
+	Delete one character -> x
+	Delete whole line -> dd
+	Undo -> u
+	Redo -> Ctrl + r
+	
+Insert text in smarter ways
+	insert before cursor -> i
+	insert after cursor -> a
+	open new line below -> o
+	open new line above -> O
+	
+Save and quit
+	save -> :w
+	quit -> :q
+	save and quit -> :wq
+	save and quit(no colon) -> ZZ
+	quit without saving -> :q!
